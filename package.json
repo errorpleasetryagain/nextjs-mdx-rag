@@ -1,0 +1,21 @@
+{
+  "name": "nextjs-mdx-rag",
+  "version": "1.0.0",
+  "description": "RAG pipeline for Next.js MDX sites — Voyage AI embeddings, Neon Postgres, Claude Haiku",
+  "private": true,
+  "scripts": {
+    "setup-db": "tsx scripts/setup-db.ts",
+    "index": "tsx scripts/index-articles.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@vercel/postgres": "^0.10.0",
+    "gray-matter": "^4.0.3",
+    "next": "14.2.35"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.0.0"
+  }
+}
